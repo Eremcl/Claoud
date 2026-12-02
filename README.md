@@ -1,6 +1,17 @@
 # LGS Masası
 
-> **Yeni: Matematik Savaşı** (`matematik-savasi.html`). Matematik öğreten, 2.5D, sevimli çizimli bir savaş oyunu. Tek dosyadır, tarayıcıda açman yeterli.
+> **Yeni: Hasan** (`hasan.html`). Her dili A1'den C2'ye öğreten, kendi yapay zekası olan bir dil uygulaması. İçinde satranç dersleri de var.
+>
+> - **Diller:** Listede 46 dil var. Listede olmayan bir dili de adını yazarak ekleyebilirsin. Açıklama dili (Türkçe, İngilizce ya da başka bir dil) ayrıca seçilir.
+> - **Seviyeler:** A1, A2, B1, B2, C1 ve C2. Her seviyede 6 ünite, her ünitede 4 ders, Hasan'la bir konuşma ve bir ünite sınavı var. 18 soruluk seviye testiyle nereden başlayacağını bulabilirsin.
+> - **Dersler:** 7 alıştırma türü var: seçme, kelime kartlarıyla çeviri, dinleme, eşleştirme, boşluk doldurma, yazma ve sesli söyleme. Hasan her dersi senin dilin ve seviyen için yazar. Yanlış cevapta "Neden?" diye sorabilirsin. Can, XP, gün serisi, günlük hedef ve rozetler de var.
+> - **Konuş:** Hasan'la senaryolu ya da serbest sohbet edebilir, kendi senaryonu yazabilirsin. Hasan her mesajını düzeltir, daha doğal söyleyişi gösterir ve sonunda puan verir.
+> - **Tekrar:** Öğrendiğin kelimeler bir deftere birikir. Zamanı gelenler tekrar sorulur, hataların ayrıca çalışılır.
+> - **Satranç:** 6 bölümde 21 ders var: taşlar, taş alma, şah ve mat, rok, geçerken alma, terfi, çatal, açmaz, iki hamlede mat, piyon savaşı ve vezirle mat. Sonra 5 zorluk seviyesinde Hasan'a karşı oynayabilirsin (geri al, ipucu, "Hasan'a sor"). Satranç motoru dosyanın içindedir ve internetsiz çalışır.
+> - **Yapay zeka:** Uygulama claude.ai'de Artifact olarak açıldığında, açan kişinin kendi Claude hesabını kullanır. Sunucu ya da API anahtarı gerekmez. Sesli okuma ve mikrofonla dinleme de oradan gelir. Tarayıcıda dosyayı doğrudan açarsan yapay zeka kapalı olur. O durumda satranç, tekrar ve İngilizce, Almanca, İspanyolca, Fransızca, İtalyanca ve Türkçe için hazır A1 dersleri çalışır.
+> - İlerleme `localStorage` alanında saklanır. Claude'da açıkken hesabına da kaydedilir, böylece başka cihazda kaldığın yerden devam edersin.
+>
+> **Matematik Savaşı** (`matematik-savasi.html`). Matematik öğreten, 2.5D, sevimli çizimli bir savaş oyunu. Tek dosyadır, tarayıcıda açman yeterli.
 >
 > - **Başlangıç:** Zorluk (Kolay / Orta / Zor), sınıf (5–8) ve rakip (Bot ya da 2. oyuncu) seçilir. Zorluk arttıkça botun birimleri daha çok cana sahip olur, daha çok hasar verir ve daha hızlı ateş eder.
 > - **Ordu:** 10 askerle başlarsın. Bayrağı sürükleyerek (ya da WASD / oklarla) savaş hattını ayarlarsın. Oyuncu 1 **R**, Oyuncu 2 **H** tuşuyla saldırıyı başlatır ya da durdurur.
